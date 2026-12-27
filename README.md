@@ -4,16 +4,16 @@ I'm a backend and full-stack developer in Karachi, Pakistan. I build APIs and th
 
 ## What I've built
 
-**Docent AI** (final year project, team of four)
-A chatbot that answers questions from 68 university policy PDFs and links every answer to the page it came from. I worked on the backend and AI integration.
+**Docent AI** (final year project, team of four)\
+A chatbot that answers questions from 68 university policy PDFs and links every answer to the page it came from. I worked on the backend and AI integration.\
 `Python` `FastAPI` `LangChain` `FAISS` `BM25` `Supabase`
 
-**[Library management API](https://github.com/abdullah41212/Library-management-system)**
-A REST API with login, roles, a book catalogue, and loans and returns.
+**[Library management API](https://github.com/abdullah41212/Library-management-system)**\
+A REST API with login, roles, a book catalogue, and loans and returns.\
 `C#` `ASP.NET Core` `EF Core` `SQL Server` `JWT`
 
-**[Course outcome analysis](https://github.com/abdullah41212/CLO-PLO-Attainment-Analysis)**
-A web app where teachers enter marks and see how well each student meets the course and programme outcomes.
+**[Course outcome analysis](https://github.com/abdullah41212/CLO-PLO-Attainment-Analysis)**\
+A web app where teachers enter marks and see how well each student meets the course and programme outcomes.\
 `React` `Redux Toolkit` `Node.js` `Express` `SQL Server`
 
 ## What I work with
