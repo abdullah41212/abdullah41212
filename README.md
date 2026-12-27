@@ -1,6 +1,6 @@
 # Hi, I'm Abdullah
 
-I'm a backend and full-stack developer in Karachi, Pakistan. I build APIs and the databases behind them, and I'm comfortable taking a feature through to the React front end.
+I'm a web and mobile app developer in Karachi, Pakistan, with backend knowledge. I build APIs and the databases behind them, and I'm comfortable taking a feature through to the React front end.
 
 ## What I've built
 
